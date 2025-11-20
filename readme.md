@@ -37,7 +37,7 @@ If you are in doubt about your abilities to do this at home (especially your dri
             <li>25/64 inch</li>
         </ul>
     </li>
-    <li>Socket wrench and head to tighten bolts (my bolts used a 20mm socket)</li>
+    <li>Socket wrench and head to tighten bolts (my bolts used a 17mm socket)</li>
     <li>Another wrench (can be another socket wrench, but you can also just use the wrench that came with your B2L)</li>
     <li>5x bolts (M10, 8.8 grade, 80MM length, see note below) </li>
     <li>9x nuts (class 8, see note below) </li>
@@ -61,6 +61,10 @@ It's important to note that the 5 inner holes are different from the 4 outer one
 All of the holes should be at least 19mm forward of the previous hole (the <i>middle</i> of the new hole should be 19mm from the <i>middle</i> of the previous hole). If you are less than 19mm from the old holes, you run the risk of drilling into the nut of the old holes. <b>I highly recommend drilling 19.5mm forward of the previous holes.</b> Here's what the 5 middle holes will be like after the mod
 
 <img src="images/b2lgraphicmod.png">
+
+And here's a picture of what the outer holes will look like. Note the welded and powder coated nut.
+
+<img src="images/moddedbottom-2.jpg">
 
 <h3>Marking the holes</h3>
 Using your ruler and marker, mark a hole 19.5mm forward from the middle of the bottom left hole. Do the same with the top right hole. You can continue doing this for all of them, but its faster to set the bar centered on these markings and just mark in the middle of the bar's holes. Try your hardest to be accurate, but these markings don't have to be perfect, since there's a little room for play in the bolt holes on the bar. Ensure the bar isn't off center.
